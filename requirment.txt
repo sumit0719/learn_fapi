@@ -1,0 +1,100 @@
+{
+  "student_roll": 1,
+  "student_name": "sumit",
+  "student_class": "fst",
+  "student_contact": 88888,
+  "student_address": "ggg",
+  "student_marks": {
+    "Math": 3,
+    "Math2": 8,
+    "Physic1": 6,
+    "Physic2": 7
+  }
+}
+
+{
+  "student_roll": 2,
+  "student_name": "harsh",
+  "student_class": "sec",
+  "student_contact": 88889,
+  "student_address": "hhh",
+  "student_marks": {
+    "Math": 77,
+    "Math2": 89,
+    "Physic1": 96,
+    "Physic2": 71
+  }
+}
+
+
+{
+  "student_roll": 3,
+  "student_name": "ansh",
+  "student_class": "third",
+  "student_contact": 88890,
+  "student_address": "iii",
+  "student_marks": {
+    "Math": 77,
+    "Math2": 29,
+    "Physic1": 36,
+    "Physic2": 61
+  }
+}
+
+{
+  "subject_id": 1,
+  "subject_name": "physic",
+  "subject_status": true,
+  "subject_description": "string",
+  "min_pass_marks": 30
+}
+{
+  "subject_id": 2,
+  "subject_name": "physic2",
+  "subject_status": true,
+  "subject_description": "what",
+  "min_pass_marks": 40
+}
+
+{
+  "subject_id": 3,
+  "subject_name": "math",
+  "subject_status": true,
+  "subject_description": "honey",
+  "min_pass_marks": 33
+}
+
+{
+  "subject_id": 4,
+  "subject_name": "math2",
+  "subject_status": true,
+  "subject_description": "whoo",
+  "min_pass_marks": 27
+}
+
+
+{
+  "student_roll": 3,
+  "subject_id": 1,
+  "marks_obtained": 98
+}
+
+{
+  "student_roll": 4,
+  "subject_id": 4,
+  "marks_obtained": 56
+}
+
+
+{
+  "student_roll": 2,
+  "subject_id": 2,
+  "marks_obtained": 20
+}
+
+
+{
+  "student_roll": 1,
+  "subject_id": 3,
+  "marks_obtained": 77
+}
